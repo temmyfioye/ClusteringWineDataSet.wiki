@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the ClusteringWineDataSet wiki!
+Welcome to the Clustering Wine DataSet wiki!
 The objective of this analysis is to apply clustering algorithms, namely K-means and Agglomerative Hierarchical Clustering (AHC), to partition the dataset into groups based on similarities. The dataset is available on Kaggle. It consists of six classes. 
 
 # K-Means and Agglomerative Hierarchical Clustering
