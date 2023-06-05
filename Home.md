@@ -26,7 +26,7 @@ This suggests that the choice of scaling technique can impact the performance of
 
 It is important to consider the characteristics of the dataset and the specific requirements of the analysis when selecting the scaling technique. Different scaling methods may have varying effects on the clustering results, and the choice should be made based on the specific data and clustering objectives.
 
-# References:
+# References
 * Ali Moez, 2022. Clustering in Machine Learning: 5 Essential Clustering Algorithms [online]. Available at: https://www.datacamp.com/blog/clustering-in-machine-learning-5-essential-clustering-algorithms
 * Jeong, Y., Lee, J., Moon, J., Shin, J.H. and Lu, W.D., 2018. K‑means Data Clustering with Memristor Networks. Nano Letters; Nano Lett, 18 (7), 4447-4453.
 * Zalik, K.R., 2008. An efficient k′-means clustering algorithm. Pattern Recognition Letters, 29 (9), 1385-1391.
